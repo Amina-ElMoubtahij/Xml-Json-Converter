@@ -1,0 +1,5 @@
+com\example\xmljsonconverterfx\ConverterWithoutAPI.class
+com\example\xmljsonconverterfx\ConverterWithAPI.class
+com\example\xmljsonconverterfx\XmlJsonConverterFX.class
+com\example\xmljsonconverterfx\JsonSimpleParser.class
+com\example\xmljsonconverterfx\ConverterWithoutAPI$JsonWriter.class
