@@ -14,3 +14,6 @@
 # Fichiers spécifiques système
 .DS_Store
 Thumbs.db
+
+# Vidéo lourde (sera mise dans Releases, pas dans dépôt)
+video/

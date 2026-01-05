@@ -29,8 +29,7 @@ Java application to convert **XML ↔ JSON** using two modes:
 - Compare API vs manual conversion
 
 ## Demo Video
-`video/E6.mp4` shows project usage.  
-(Download to watch if not playable on GitHub)
+The demo video is available directly on GitHub.
 
 ## Author
 Amina El Moubtahij
