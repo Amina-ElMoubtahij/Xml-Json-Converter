@@ -1,22 +1,20 @@
-# XML ↔ JSON Converter
+# XML ↔ JSON Converter (Java)
 
-## Description
-Ce projet permet la conversion bidirectionnelle entre **XML et JSON** selon deux modes distincts :
+## Project Overview
+Java application to convert **XML ↔ JSON** using two modes:  
+- **With API**: Spring Boot + Jackson  
+- **Without API**: *Manual conversion*
 
-- **With API** : conversion via une API REST Spring Boot en utilisant la bibliothèque **Jackson**
-- **Without API** : conversion locale sans aucune bibliothèque externe (utilisation de la DOM API et d’un parser JSON personnalisé)
+## Project Structure
 
-## Structure du projet
-- `XmlJsonConverterFX/` : application JavaFX (interface graphique)
+- `XmlJsonConverterFX/` : JavaFX application (GUI)
   - `ConverterWithAPI.java`
   - `ConverterWithoutAPI.java`
   - `JsonSimpleParser.java`
   - `XmlJsonConverterFX.java`
-- `xmljson-api/` : API REST Spring Boot
+- `xmljson-api/` : Spring Boot REST API
   - `ConvertController.java`
   - `XmljsonApiApplication.java`
-- `video/` : vidéo de démonstration du projet
-
 
 ## Technologies
 - Java 17
@@ -26,14 +24,18 @@ Ce projet permet la conversion bidirectionnelle entre **XML et JSON** selon deux
 - Jackson
 - DOM API
 
-## Fonctionnalités
-- Conversion XML → JSON
-- Conversion JSON → XML
-- Gestion des attributs XML
-- Comparaison des deux modes (With API / Without API)
+## Features
+- XML → JSON / JSON → XML  
+- Compare API vs manual conversion
 
-## Vidéo de démonstration
-📹 La vidéo de démonstration se trouve dans le dossier `video/`.
+## Demo Video
+`video/E6.mp4` shows project usage.  
+(Download to watch if not playable on GitHub)
 
-## Réalisé par
+## Author
 Amina El Moubtahij
+
+
+
+
+
